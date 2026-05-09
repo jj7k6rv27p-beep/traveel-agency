@@ -1,0 +1,96 @@
+const brandName = "Your Name Travel Planning";
+
+export default function TravelAdvisorWebsite() {
+  return (
+    <div className="min-h-screen bg-white text-gray-900">
+      {/* Header */}
+      <header className="p-6 border-b flex justify-between items-center">
+        <h1 className="text-xl font-semibold">{brandName}</h1>
+        <nav className="space-x-6 text-sm">
+          <a href="#services" className="hover:underline">Services</a>
+          <a href="#about" className="hover:underline">About</a>
+          <a href="#contact" className="hover:underline">Contact</a>
+        </nav>
+      </header>
+
+      {/* Hero */}
+      <section className="p-10 max-w-4xl mx-auto text-center">
+        <h2 className="text-4xl font-bold mb-4">
+          Stress-free travel planning, done for you
+        </h2>
+        <p className="text-gray-600 mb-6">
+          I help you plan cruises, vacations, and getaways tailored to your budget and style.
+        </p>
+        <a
+          href="#contact"
+          className="inline-block bg-black text-white px-6 py-3 rounded-xl"
+        >
+          Plan Your Trip
+        </a>
+      </section>
+
+      {/* Services */}
+      <section id="services" className="p-10 bg-gray-50">
+        <div className="max-w-4xl mx-auto">
+          <h3 className="text-2xl font-semibold mb-6">Services</h3>
+          <div className="grid md:grid-cols-3 gap-6">
+            <div className="p-4 bg-white rounded-xl shadow">
+              <h4 className="font-semibold mb-2">Cruises</h4>
+              <p className="text-sm text-gray-600">
+                Find the best cruise lines, cabins, and itineraries.
+              </p>
+            </div>
+            <div className="p-4 bg-white rounded-xl shadow">
+              <h4 className="font-semibold mb-2">Vacations</h4>
+              <p className="text-sm text-gray-600">
+                All-inclusive resorts, family trips, and custom getaways.
+              </p>
+            </div>
+            <div className="p-4 bg-white rounded-xl shadow">
+              <h4 className="font-semibold mb-2">Honeymoons</h4>
+              <p className="text-sm text-gray-600">
+                Romantic, stress-free planning for your special trip.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* About */}
+      <section id="about" className="p-10 max-w-4xl mx-auto">
+        <h3 className="text-2xl font-semibold mb-4">About Me</h3>
+        <p className="text-gray-600">
+          I’m a travel advisor focused on helping clients plan smooth, affordable,
+          and memorable trips. I handle the research and booking so you don’t have to.
+        </p>
+      </section>
+
+      {/* Contact */}
+      <section id="contact" className="p-10 bg-gray-50">
+        <div className="max-w-4xl mx-auto">
+          <h3 className="text-2xl font-semibold mb-4">Contact</h3>
+          <p className="text-gray-600 mb-4">
+            Ready to plan your trip? Send a message below.
+          </p>
+          <form className="grid gap-4">
+            <input className="p-3 border rounded" placeholder="Your name" />
+            <input className="p-3 border rounded" placeholder="Email" />
+            <textarea
+              className="p-3 border rounded"
+              placeholder="Tell me about your trip"
+              rows="4"
+            />
+            <button className="bg-black text-white px-6 py-3 rounded-xl">
+              Send Inquiry
+            </button>
+          </form>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="p-6 text-center text-sm text-gray-500">
+        © {new Date().getFullYear()} {brandName}. All rights reserved.
+      </footer>
+    </div>
+  );
+}
